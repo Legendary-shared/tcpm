@@ -1,0 +1,17 @@
+# Keil build output
+/Output*/
+/Listings/
+/Objects/
+
+# Local IDE and debug settings
+/Project.uvguix.*
+/Project.uvoptx
+/JLinkSettings.ini
+/JLinkLog.txt
+/EventRecorderStub.scvd
+
+# Build logs
+/*.log
+
+# Local backup of the pre-cleanup Git history
+/.local-history-backup/
